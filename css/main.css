@@ -1,0 +1,401 @@
+:root{
+    --padding-section: 100px 0;
+    --topic-font:  "Montserrat", sans-serif;
+    --second-font:  "Poppins", sans-serif;
+
+}
+.mb-15{
+    margin-bottom: 15px;
+}
+.container{
+    width: 80%;
+}
+.topic-font{
+    font-family: "Montserrat", sans-serif;
+}
+.second-font{
+    font-family: "Poppins", sans-serif;
+}
+.text-p{
+    color: #748182;
+}
+.bg-gray{
+    background-color: #5B5B5B;
+}
+.bg-light-gray{
+    background-color: #7d7e7e39;
+}
+.w-48{
+    width: 48%;
+}
+
+/* -----------------------------navbar------------------------ */
+/* .navbar{
+    position: sticky;
+} */
+.active{
+    border-bottom: 2px solid white;
+    width: fit-content;
+    transition: all 0.6s ease;
+}
+
+/* -----------------------------home------------------------ */
+#home{
+    background-image:linear-gradient(rgba(0 , 0 ,0 , 0.6)) , url(../images/bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}   
+#home .cd-headline{
+    font-size: 4.4rem;
+}
+#home .container .circle{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: rgba(0 , 0 ,0 , 0.6);
+}
+#home .container h3{
+    font-size: 50px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+#home .container article h1{
+    font-size: 60px;
+    font-weight: 200;
+    line-height: 72px;
+}
+#home .container ul{
+    margin-top: 50px;
+}
+#home .container ul li i{
+    color: white;
+    font-size: 13px;
+}
+/* -----------------------------about------------------------ */
+#about{
+    padding: var(--padding-section);
+}
+#about .myimg{
+    padding-right:30px;
+}
+#about .about-me{
+    
+    color: #748182;
+}
+#about .about-me h3{
+    font-weight: 800;
+    color: #343434;
+}
+#about .about-me{
+    margin-bottom: 70px;
+}
+#about .container .myimgx{
+    position: relative;
+}
+#about .container .myimg:after {
+    content: "";
+    width: 25%;
+    height: 60%;
+    position: absolute;
+    left: 13.5%;
+    bottom: -83%;
+    background-image: url(../images/dots.png);
+    background-repeat: repeat;
+    z-index: -1;
+}
+#about .container .about-me .skills{
+    gap: 30px;
+}
+#about .container .about-me .progress{
+    height: 25px;
+    box-shadow: 0px 2px 7px rgba(0, 0, 0, 0.15) inset;
+}
+#about .container .about-me .btn{
+    font-size: 13px;
+    font-weight: 400;
+    margin-top: 30px;
+}
+#about .container .about-me .btns .light{
+    background-color: black;
+    color: white;
+}
+#about .container .about-me .btns .light:hover{
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+}
+/* -----------------------------services------------------------ */
+#services{
+    background-color: #F7F7F7;
+}
+#services h2{
+    position: relative;
+}
+#services h2::after{
+    content: "";
+    width: 17%;
+    height: 10px;
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    background-image: url(../images/dots.png);
+    background-repeat: repeat;
+    z-index: 2;
+    transform: translate(-50% );
+}
+#services .icon {
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+    margin: 0 auto;
+    text-align: center;
+    background-color:  #F7F7F7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#services p{
+    color: #748182;
+}
+#services .card:hover .icon {
+    background-color: black;
+    color: white;
+    transition: all 0.5s ease-in-out;
+}
+#services .container .card .icon i {
+    font-size: 30px;
+}
+/* -----------------------------portfolio------------------------ */
+#portfolio h2{
+    position: relative;
+    margin-bottom: 80px;
+}
+#portfolio h2::after{
+    content: "";
+    width: 17%;
+    height: 10px;
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    background-image: url(../images/dots.png);
+    background-repeat: repeat;
+    z-index: 2;
+    transform: translate(-50% );
+}
+
+#portfolio .overlay .links .circle{
+    height: 35px;
+    width: 35px;
+    border-radius: 50%;
+    text-align: center;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#portfolio .overlay .links .circle i{
+    color: white;
+}
+ /* #portfolio .myimg{
+  position: relative;
+  overflow: hidden;
+}
+#portfolio .myimg .overlay {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  right: 5px;
+  bottom: 5px;
+  background: rgba(175, 55, 55, 0.95);
+  opacity: 0;
+  -webkit-transition: all 0.5s;
+  transition: all 0.5s;
+  z-index: 2;
+ 
+  transform: translateY(10px);
+}
+#portfolio .myimg:hover .overlay {
+  opacity: 1;
+  -webkit-transform: translateY(0);
+  transform: translateY(0);
+}
+
+#portfolio .myimg:hover .links {
+    display: block;
+  transform: translateY(0);
+} */
+
+
+
+
+ .overlay {
+  position: absolute;
+  top: 10px; 
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  background-color: rgba(255, 255, 255, 0.9);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.5s ease; 
+  pointer-events: none;
+  border-radius: none;
+}
+
+
+
+
+
+/* -----------------------------clients------------------------ */
+#clients{
+    background-color: #F7F7F7;
+}
+#clients h2{
+    position: relative;
+    margin-bottom: 80px;
+}
+#clients h2::after{
+    content: "";
+    width: 17%;
+    height: 10px;
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    background-image: url(../images/dots.png);
+    background-repeat: repeat;
+    z-index: 2;
+    transform: translate(-50% );
+}
+#clients .carousel-inner img{
+    width: 90px;
+}
+.carousel-indicators [data-bs-target] {
+    box-sizing: content-box;
+    flex: 0 1 auto;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    padding: 0;
+    margin-right: 3px;
+    margin-left: 3px;
+    text-indent: -999px;
+    cursor: pointer;
+    background-color:#9da9a57a;
+    background-clip: padding-box;
+    border: 0;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    opacity: .5;
+    transition: opacity .6s ease;
+}
+.carousel-indicators .active {
+    background-color: #626363;
+}
+/* -----------------------------team------------------------ */
+#team{
+    background-color: #F7F7F7;
+}
+#team h2{
+    position: relative;
+    margin-bottom: 80px;
+}
+#team h2::after{
+    content: "";
+    width: 17%;
+    height: 10px;
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    background-image: url(../images/dots.png);
+    background-repeat: repeat;
+    z-index: 2;
+    transform: translate(-50% );
+}
+#team .container .inner .card .myimg{
+    overflow: hidden;
+}
+
+#team .container .inner img {
+    transition: all 0.5s ease;
+}
+
+#team .container .card:hover img {
+    transform: scale(1.3);
+}
+#team .overlay ul i{
+    color: white;
+}
+/* #team .card {
+    position: relative;
+}
+#team  .overlay{
+    background-color: aqua;
+    position: absolute  ;
+    height: 80%;
+    top: 10px;
+    right: 10px;
+    left: 10px;
+    opacity: 0;
+    transform: rotateY(180deg) scale(0.5, 0.5);
+    inset: 5px;
+    transition: 0.5s;
+    z-index: ;
+} */
+#team .overlay ul .box{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: black;
+}
+#team .overlay ul li:hover .box{
+    background-color: white;
+    color: black;
+    transition: all 0.3s ease;
+}
+#team .overlay ul li:hover i{
+    color: black;
+}
+/* -----------------------------contact------------------------ */
+#contact h2{
+    position: relative;
+    margin-bottom: 80px;
+}
+#contact h2::after{
+    content: "";
+    width: 17%;
+    height: 10px;
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    background-image: url(../images/dots.png);
+    background-repeat: repeat;
+    z-index: 2;
+    transform: translate(-50% );
+}
+#contact .icon {
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    margin: 0 auto;
+    text-align: center;
+    background-color:  #F7F7F7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#contact p{
+    color: #748182;
+}
+#contact .card:hover .icon {
+    background-color: black;
+    color: white;
+    transition: all 0.5s ease-in-out;
+}
+#contact .container .card .icon i {
+    font-size: 25px;
+}
+/* -----------------------------footer------------------------ */
